@@ -1,9 +1,9 @@
 [
   {
     "Author": "Nyx",
-    "Name": "Plaps Syncer",
+    "Name": "PlapSync",
     "InternalName": "PlapsSyncer",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "Restarts the emote of everyone nearby on the same frame, so modded animations and the sounds attached to them line up again. Drop-in replacement for /heels emotesync in chat triggers.\n\n/plapsync \u2014 sync\n/plapsync full \u2014 also replay the intro\n/plapsync delay <seconds> \u2014 sync after a delay\n/plapsync debug \u2014 dump timeline state\n/plapsync quiet \u2014 toggle the chat confirmation",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,9 +20,9 @@
     "Punchline": "Syncs emote animations and their sounds in one go.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Nyx-Lotus/AnimationAudioSyncer",
-    "LastUpdate": 1796073487,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/AnimationAudioSyncer/data/dist/v0.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/AnimationAudioSyncer/data/dist/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/AnimationAudioSyncer/data/dist/v0.1.0/latest.zip"
+    "LastUpdate": 1796074849,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/AnimationAudioSyncer/data/dist/v0.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/AnimationAudioSyncer/data/dist/v0.1.1/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/AnimationAudioSyncer/data/dist/v0.1.1/latest.zip"
   }
 ]
