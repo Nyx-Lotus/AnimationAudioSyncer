@@ -4,6 +4,6 @@
         <AppendPlatformToOutputPath>false</AppendPlatformToOutputPath>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
         <Nullable>enable</Nullable>
-        <Version>0.1.1.0</Version>
+        <Version>0.1.2.0</Version>
     </PropertyGroup>
 </Project>
