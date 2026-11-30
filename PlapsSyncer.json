@@ -1,0 +1,9 @@
+{
+  "Author": "Nyx",
+  "Name": "Plaps Syncer",
+  "Punchline": "Syncs emote animations and their sounds in one go.",
+  "Description": "Restarts the emote of everyone nearby on the same frame, so modded animations and the sounds attached to them line up again. Drop-in replacement for /heels emotesync in chat triggers.\n\n/plapsync — sync\n/plapsync full — also replay the intro\n/plapsync delay <seconds> — sync after a delay\n/plapsync debug — dump timeline state\n/plapsync quiet — toggle the chat confirmation",
+  "InternalName": "PlapsSyncer",
+  "ApplicableVersion": "any",
+  "Tags": ["emote", "animation", "sync", "sound"]
+}
