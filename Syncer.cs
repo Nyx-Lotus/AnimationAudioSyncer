@@ -162,7 +162,7 @@ internal sealed unsafe class Syncer {
     private void After(int ticks, Action action) {
         framework.RunOnTick(() => {
             try { action(); }
-            catch (Exception ex) { log.Error(ex, "Plaps Syncer tick action failed"); }
+            catch (Exception ex) { log.Error(ex, "PlapSync tick action failed"); }
         }, delayTicks: ticks, cancellationToken: token);
     }
 

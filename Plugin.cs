@@ -9,7 +9,7 @@ namespace PlapsSyncer;
 
 public sealed class Plugin : IDalamudPlugin {
     private const string Command = "/plapsync";
-    private const string Tag = "Plaps Syncer";
+    private const string Tag = "PlapSync";
     private const string Usage = "/plapsync [full] [delay <seconds>] · /plapsync debug · /plapsync quiet";
 
     private readonly IDalamudPluginInterface pluginInterface;

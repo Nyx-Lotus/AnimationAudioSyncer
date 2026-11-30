@@ -1,10 +1,10 @@
-# Plaps Syncer
+# PlapSync
 
 Dalamud plugin that syncs multi-person emote animations **and the sounds attached to them**.
 
 `/heels emotesync` (SimpleHeels) rewinds only the Havok skeleton. Sounds and VFX in an animation are keys on the
 emote's scheduler timeline, which keeps its own clock, so after a skeleton-only rewind the sound keeps firing on
-the old loop boundary. Plaps Syncer restarts the emote's timeline itself, on the same frame for every emoting
+the old loop boundary. PlapSync restarts the emote's timeline itself, on the same frame for every emoting
 player nearby, so the animation, its sounds and its VFX all start from frame 0 together.
 
 Client-side only: it changes what your own client plays. Everyone who wants to hear it synced runs it on their own
@@ -25,7 +25,7 @@ one tick and replays it, and says so in the log.
 
 ## Install
 
-Add this to Dalamud's custom plugin repositories (`/xlsettings` → Experimental), save, then install **Plaps Syncer** from the plugin installer:
+Add this to Dalamud's custom plugin repositories (`/xlsettings` → Experimental), save, then install **PlapSync** from the plugin installer:
 
 ```
 https://raw.githubusercontent.com/Nyx-Lotus/AnimationAudioSyncer/data/pluginmaster.json
